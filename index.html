@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GreenLink - Sustainable Waste Management Platform</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <i class="fas fa-leaf"></i>
+          <span>GreenLink</span>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#revenue" class="nav-link">Pricing</a></li>
+          <li><a href="#impact" class="nav-link">Impact</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-container">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            Transform Waste into <span class="highlight">Value</span>
+          </h1>
+          <p class="hero-subtitle">
+            Connect suppliers and buyers in Vietnam's first B2B organic waste
+            marketplace. Reduce costs, maximize revenue, and build a sustainable
+            future.
+          </p>
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-number">30%</span>
+              <span class="stat-label">Cost Reduction</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">5B VND</span>
+              <span class="stat-label">Projected Revenue</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">100kg+</span>
+              <span class="stat-label">Daily Capacity</span>
+            </div>
+          </div>
+          <div class="hero-buttons">
+            <button
+              class="btn btn-primary"
+              onclick="scrollToSection('contact')"
+            >
+              Get Started
+            </button>
+            <button
+              class="btn btn-secondary"
+              onclick="scrollToSection('services')"
+            >
+              Learn More
+            </button>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="floating-card">
+            <i class="fas fa-recycle"></i>
+            <h3>Circular Economy</h3>
+            <p>Waste becomes resources</p>
+          </div>
+          <div class="floating-card">
+            <i class="fas fa-chart-line"></i>
+            <h3>Analytics Dashboard</h3>
+            <p>Track your impact</p>
+          </div>
+          <div class="floating-card">
+            <i class="fas fa-mobile-alt"></i>
+            <h3>Mobile App</h3>
+            <p>Manage on the go</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Services</h2>
+          <p>Comprehensive waste management solutions for modern businesses</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-laptop-code"></i>
+            </div>
+            <h3>Web Platform & Mobile App</h3>
+            <p>
+              GreenLink platform connecting suppliers and buyers with real-time
+              matching, quality verification, and transaction management.
+            </p>
+            <ul class="service-features">
+              <li>Real-time waste matching</li>
+              <li>Quality verification system</li>
+              <li>Mobile app for on-the-go management</li>
+              <li>Secure payment processing</li>
+            </ul>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-truck"></i>
+            </div>
+            <h3>B2B Pre-processing & Pickup</h3>
+            <p>
+              Professional waste collection and pre-processing services for
+              businesses generating 100kg+ organic waste daily.
+            </p>
+            <ul class="service-features">
+              <li>Scheduled pickup services</li>
+              <li>On-site waste audits</li>
+              <li>Quality sorting and processing</li>
+              <li>Logistics optimization</li>
+            </ul>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-chart-bar"></i>
+            </div>
+            <h3>Waste Quality Analytics</h3>
+            <p>
+              Subscription-based dashboard providing detailed insights into
+              waste composition, quality metrics, and optimization
+              opportunities.
+            </p>
+            <ul class="service-features">
+              <li>Real-time quality monitoring</li>
+              <li>Composition analysis</li>
+              <li>Performance benchmarking</li>
+              <li>Custom reporting</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Target Customers Section -->
+    <section class="customers">
+      <div class="container">
+        <div class="section-header">
+          <h2>Who We Serve</h2>
+          <p>Connecting waste generators with resource seekers</p>
+        </div>
+        <div class="customers-grid">
+          <div class="customer-card">
+            <div class="customer-icon">
+              <i class="fas fa-store"></i>
+            </div>
+            <h3>Suppliers</h3>
+            <p>
+              F&B chains, cafés, and households with gardens generating 100kg+
+              organic waste daily
+            </p>
+            <div class="customer-benefits">
+              <span class="benefit">Reduce disposal costs</span>
+              <span class="benefit">Generate revenue</span>
+              <span class="benefit">Meet sustainability goals</span>
+            </div>
+          </div>
+          <div class="customer-card">
+            <div class="customer-icon">
+              <i class="fas fa-industry"></i>
+            </div>
+            <h3>Buyers</h3>
+            <p>
+              Startups and manufacturers producing candles, organic fertilizer,
+              biomass fuel, and animal feed
+            </p>
+            <div class="customer-benefits">
+              <span class="benefit">Access quality materials</span>
+              <span class="benefit">Competitive pricing</span>
+              <span class="benefit">Reliable supply chain</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Revenue Model Section -->
+    <section id="revenue" class="revenue">
+      <div class="container">
+        <div class="section-header">
+          <h2>Revenue Streams</h2>
+          <p>Multiple income sources driving sustainable growth</p>
+        </div>
+        <div class="revenue-grid">
+          <div class="revenue-card">
+            <div class="revenue-icon">
+              <i class="fas fa-calendar-alt"></i>
+            </div>
+            <h3>Monthly Subscriptions</h3>
+            <p class="revenue-amount">From suppliers</p>
+            <p>Recurring revenue from platform access and basic services</p>
+          </div>
+          <div class="revenue-card">
+            <div class="revenue-icon">
+              <i class="fas fa-percentage"></i>
+            </div>
+            <h3>Transaction Commissions</h3>
+            <p class="revenue-amount">2-5% per deal</p>
+            <p>Commission on each successful waste transaction</p>
+          </div>
+          <div class="revenue-card">
+            <div class="revenue-icon">
+              <i class="fas fa-star"></i>
+            </div>
+            <h3>Premium Services</h3>
+            <p class="revenue-amount">Value-added</p>
+            <p>On-site audits, scheduled pickups, and quality verification</p>
+          </div>
+        </div>
+        <div class="projection-card">
+          <h3>Projected Revenue: 5 Billion VND by Year 2</h3>
+          <p>Based on subscription growth and transaction volume</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section id="impact" class="impact">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Impact</h2>
+          <p>
+            Creating positive change across economic, environmental, and social
+            dimensions
+          </p>
+        </div>
+        <div class="impact-tabs">
+          <button class="tab-btn active" onclick="showTab('economic')">
+            Economic
+          </button>
+          <button class="tab-btn" onclick="showTab('environmental')">
+            Environmental
+          </button>
+          <button class="tab-btn" onclick="showTab('social')">Social</button>
+        </div>
+        <div class="impact-content">
+          <div id="economic" class="tab-content active">
+            <div class="impact-grid">
+              <div class="impact-item">
+                <i class="fas fa-dollar-sign"></i>
+                <h3>Cost Reduction</h3>
+                <p>
+                  Reduce waste transportation and landfill costs by up to 30%
+                  for suppliers
+                </p>
+              </div>
+              <div class="impact-item">
+                <i class="fas fa-chart-line"></i>
+                <h3>Revenue Generation</h3>
+                <p>
+                  Transform waste into valuable resources, creating new income
+                  streams
+                </p>
+              </div>
+              <div class="impact-item">
+                <i class="fas fa-handshake"></i>
+                <h3>Market Efficiency</h3>
+                <p>
+                  Connect supply and demand efficiently, reducing market
+                  friction
+                </p>
+              </div>
+            </div>
+          </div>
+          <div id="environmental" class="tab-content">
+            <div class="impact-grid">
+              <div class="impact-item">
+                <i class="fas fa-recycle"></i>
+                <h3>Waste Minimization</h3>
+                <p>
+                  Minimize organic landfill waste through circular economy
+                  principles
+                </p>
+              </div>
+              <div class="impact-item">
+                <i class="fas fa-leaf"></i>
+                <h3>Emission Reduction</h3>
+                <p>
+                  Reduce methane and CO₂ emissions from organic waste
+                  decomposition
+                </p>
+              </div>
+              <div class="impact-item">
+                <i class="fas fa-globe"></i>
+                <h3>Sustainable Production</h3>
+                <p>
+                  Support circular economy and sustainable production practices
+                </p>
+              </div>
+            </div>
+          </div>
+          <div id="social" class="tab-content">
+            <div class="impact-grid">
+              <div class="impact-item">
+                <i class="fas fa-users"></i>
+                <h3>Green Jobs</h3>
+                <p>
+                  Create employment opportunities in pre-processing and waste
+                  management
+                </p>
+              </div>
+              <div class="impact-item">
+                <i class="fas fa-sort"></i>
+                <h3>Waste Sorting</h3>
+                <p>Encourage proper waste sorting at the source</p>
+              </div>
+              <div class="impact-item">
+                <i class="fas fa-lightbulb"></i>
+                <h3>Environmental Awareness</h3>
+                <p>Increase environmental consciousness in urban communities</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="section-header">
+          <h2>Get Started Today</h2>
+          <p>Join the sustainable waste management revolution</p>
+        </div>
+        <div class="contact-content">
+          <div class="contact-info">
+            <h3>Ready to Transform Your Waste?</h3>
+            <p>
+              Contact us to learn more about how GreenLink can help your
+              business reduce costs, generate revenue, and contribute to a
+              sustainable future.
+            </p>
+            <div class="contact-details">
+              <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>contact@greenlink.vn</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <span>+84 123 456 789</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Ho Chi Minh City, Vietnam</span>
+              </div>
+            </div>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Your Name"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Your Email"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <input
+                type="text"
+                id="company"
+                name="company"
+                placeholder="Company Name"
+              />
+            </div>
+            <div class="form-group">
+              <select id="interest" name="interest" required>
+                <option value="">I'm interested in...</option>
+                <option value="supplier">Becoming a Supplier</option>
+                <option value="buyer">Becoming a Buyer</option>
+                <option value="partnership">Partnership Opportunities</option>
+                <option value="investment">Investment Opportunities</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <textarea
+                id="message"
+                name="message"
+                placeholder="Tell us about your waste management needs..."
+                rows="5"
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <div class="footer-logo">
+              <i class="fas fa-leaf"></i>
+              <span>GreenLink</span>
+            </div>
+            <p>
+              Transforming waste into value through sustainable B2B marketplace
+              solutions.
+            </p>
+          </div>
+          <div class="footer-section">
+            <h4>Services</h4>
+            <ul>
+              <li><a href="#services">Web Platform</a></li>
+              <li><a href="#services">Mobile App</a></li>
+              <li><a href="#services">B2B Processing</a></li>
+              <li><a href="#services">Analytics Dashboard</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#impact">Our Impact</a></li>
+              <li><a href="#revenue">Pricing</a></li>
+              <li><a href="#contact">Contact</a></li>
+              <li><a href="#contact">Careers</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Connect</h4>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-linkedin"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; 2024 GreenLink. All rights reserved. | Sustainable waste
+            management for a better future.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
